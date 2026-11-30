@@ -69,3 +69,18 @@ The processed information helps users understand and manage the current state of
 - Sign In page
 - Admin page
 
+- ## ECHO Deployment
+
+**GitHub Repository:** https://github.com/pbell0330/dev-bravo
+
+**GitHub Pages Application:** https://pbell0330.github.io/dev-bravo/
+
+**GCP HTTPS Website:** https://parker.barrycumbie.com/
+
+**GCP External IP:** 34.121.152.38
+
+**SSH Verification Issue:** https://github.com/pbell0330/dev-bravo/issues/2
+
+Successfully deployed GameVault to my existing GCP virtual machine using Nginx and HTTPS. Configured a personal ED25519 SSH key and verified remote access from my Mac Terminal.
+
+
